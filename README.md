@@ -41,3 +41,19 @@ $ npm run start
 [移动端图片压缩上传demo](https://github.com/whxaxes/node-test/tree/master/server/upload/index_2.html)
 
 [websocket实现，数据收发帧解析](https://github.com/whxaxes/node-test/tree/master/server/websocket)
+
+## 银行版研发项目管理系统（阶段 1）前端
+
+本仓库新增独立前端子工程 [`bank-rd-pms/`](bank-rd-pms/README.md)（React + TypeScript + Vite），用于演示银行版研发项目管理系统的阶段 1 前端能力。该子工程与旧示例隔离，不依赖根目录 `package.json` 与旧依赖，既有示例文件保持不变。
+
+```bash
+cd bank-rd-pms
+npm ci
+npm run dev      # 本地开发，默认 http://127.0.0.1:5173
+npm run build    # 类型检查 + 生产构建
+npm run preview  # 预览构建产物
+npm run test     # Vitest + React Testing Library 自动化测试
+npm run typecheck
+```
+
+详细说明见 [bank-rd-pms/README.md](bank-rd-pms/README.md)。演示环境仅使用合成数据，前端守卫与 Mock 校验不构成生产级安全控制。
