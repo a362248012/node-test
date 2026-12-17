@@ -5,4 +5,9 @@ server/creeper/config.js
 public/txwork/
 .idea
 npm-debug.log
-yarn.lock
+yarn.lockbank-rd-pms/dist/
+bank-rd-pms/coverage/
+bank-rd-pms/.vite/
+bank-rd-pms/.env
+bank-rd-pms/.env.local
+bank-rd-pms/*.tsbuildinfo
